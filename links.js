@@ -1,6 +1,6 @@
 // Pegá cada link entre las comillas. Ejemplo: "001": "https://g.page/r/XXXX/review",
 var LINKS = {
-  "001": "https://maps.app.goo.gl/wLRc5VdSKQjVHExH9",
+  "001": "http://heladosmichel.com/",
   "002": "",
   "003": "",
   "004": "",
