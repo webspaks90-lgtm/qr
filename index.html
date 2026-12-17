@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redirigiendo</title>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px 16px">
+<p id="msg">Redirigiendo...</p>
+<script>
+  // Carga links.js sin usar la copia guardada en el navegador
+  var s = document.createElement('script');
+  s.src = 'links.js?v=' + Date.now();
+  s.onload = function () {
+    var id = new URLSearchParams(location.search).get('id');
+    var url = (LINKS[id] || '').trim();
+    if (/^https?:\/\//i.test(url)) location.replace(url);
+    else document.getElementById('msg').textContent = 'Este QR todavía no está activado.';
+  };
+  s.onerror = function () {
+    document.getElementById('msg').textContent = 'No se pudo cargar. Probá de nuevo.';
+  };
+  document.body.appendChild(s);
+</script>
+</body>
+</html>
