@@ -12,7 +12,7 @@ var LINKS = {
   "010": "",
   "011": "",
   "012": "",
-  "013": "",
+  "013": "https://search.google.com/local/writereview?placeid=ChIJU3Cwyz91fpYRciRHBaj6uqU",
   "014": "",
   "015": "",
   "016": "",
